@@ -29,7 +29,7 @@
 
 //#define AUX_CONTROLS_OUT
 
-#define BOARD_NAME "BTT SKR Pico 1.0"
+#define BOARD_NAME "BTT SKR Pico 1.0 Hot Wire HB"
 #define BOARD_URL "https://github.com/bigtreetech/SKR-Pico"
 
 #define SERIAL1_PORT 1
@@ -120,6 +120,7 @@
 #define AUXINPUT1_PIN               16 // E0 limit
 #define AUXOUTPUT0_PWM_PIN          29 // Servo
 #else
+#undef CONTROL_ENABLE
 #if CONTROL_ENABLE & CONTROL_HALT
 #define AUXINPUT1_PIN               29 // Reset/E-Stop (Servo - NOTE: this pin has no input filtering/protection)
 #else
