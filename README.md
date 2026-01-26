@@ -7,5 +7,6 @@ The project has been updated to/now uses [SDK version 2.1.1](https://github.com/
 
 The default build environment is Visual Studio Code, it is surprisingly easy to set up on Raspberry Pi - see the [Getting started](https://datasheets.raspberrypi.org/pico/getting-started-with-pico.pdf) documentation for how to for this and other platforms.
 
+This fork changes the PWM spindle to the HB connector on the SKR Pico
 ---
 2025-03-06
